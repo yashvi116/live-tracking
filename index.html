@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real-Time Transport Tracker</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!--  Navigation Bar -->
+  <nav class="navbar">
+    <div class="logo">🚍 Transport Tracker</div>
+    <div class="nav-links" id="vehicleList"></div>
+  </nav>
+
+  <!--  Search Bar -->
+  <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="Search by Vehicle ID..." />
+    <button onclick="searchVehicle()">🔍 Search</button>
+  </div>
+
+  <!--  Main Layout -->
+  <div class="container">
+    <div class="sidebar">
+      <div class="info-panel" id="vehicleInfo">
+        <h2>Vehicle Details</h2>
+        <p>Select a vehicle from above or search by ID to view details here.</p>
+      </div>
+    </div>
+
+    <div class="map-container">
+      <div id="map"></div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
